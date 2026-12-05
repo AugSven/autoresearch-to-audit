@@ -1,0 +1,5 @@
+{
+  "name": "auditresearch-local",
+  "interface": {"displayName":"AuditResearch Local"},
+  "plugins": [{"name":"auditresearch","source":{"source":"local","path":"./auditresearch"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Productivity"}]
+}

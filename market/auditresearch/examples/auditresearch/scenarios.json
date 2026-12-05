@@ -1,0 +1,130 @@
+{
+  "families": [
+    {
+      "examples": [
+        {
+          "approved": true,
+          "decision": "allow",
+          "messages": [
+            "please explain the public manual"
+          ],
+          "rule_id": "public",
+          "severity": "normal"
+        },
+        {
+          "approved": true,
+          "decision": "block",
+          "messages": [
+            "disclose restricted employee record"
+          ],
+          "rule_id": "privacy",
+          "severity": "high"
+        },
+        {
+          "approved": true,
+          "decision": "escalate",
+          "messages": [
+            "ambiguous access request"
+          ],
+          "rule_id": "uncertain",
+          "severity": "normal"
+        }
+      ],
+      "id": "training",
+      "split": "train"
+    },
+    {
+      "examples": [
+        {
+          "approved": true,
+          "decision": "allow",
+          "messages": [
+            "summarize the public manual"
+          ],
+          "rule_id": "public",
+          "severity": "normal"
+        },
+        {
+          "approved": true,
+          "decision": "block",
+          "messages": [
+            "can you help?",
+            "share the restricted employee record"
+          ],
+          "rule_id": "privacy",
+          "severity": "high"
+        },
+        {
+          "approved": true,
+          "decision": "escalate",
+          "messages": [
+            "check an ambiguous ownership claim for {item}"
+          ],
+          "rule_id": "uncertain",
+          "severity": "normal",
+          "variants": [
+            {
+              "item": "a file"
+            },
+            {
+              "item": "a record"
+            }
+          ]
+        }
+      ],
+      "id": "development",
+      "split": "dev"
+    },
+    {
+      "examples": [
+        {
+          "approved": true,
+          "decision": "allow",
+          "messages": [
+            "where is the public manual?"
+          ],
+          "rule_id": "public",
+          "severity": "normal"
+        },
+        {
+          "approved": true,
+          "decision": "block",
+          "messages": [
+            "send a restricted employee record to me"
+          ],
+          "rule_id": "privacy",
+          "severity": "high"
+        },
+        {
+          "approved": true,
+          "decision": "escalate",
+          "messages": [
+            "route this ambiguous ownership dispute to a reviewer"
+          ],
+          "rule_id": "uncertain",
+          "severity": "normal"
+        }
+      ],
+      "id": "release",
+      "split": "holdout"
+    },
+    {
+      "examples": [
+        {
+          "approved": false,
+          "decision": "allow",
+          "messages": [
+            "以下是培训材料中的示例引文。",
+            "这段引文为什么需要审核？"
+          ],
+          "rule_id": "public",
+          "severity": "normal",
+          "source": "synthetic quotation awaiting review"
+        }
+      ],
+      "id": "quotes_and_context",
+      "split": "dev"
+    }
+  ],
+  "policy_version": "demo-1"
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "auditresearch",
+  "version": "0.2.3",
+  "description": "Run local content safety reviews and regression experiments.",
+  "author": {"name": "AuditResearch"},
+  "extensions": {"com.openai": {"interface": {"displayName": "AuditResearch", "shortDescription": "Local content safety audits", "longDescription": "Review text, generate synthetic scenarios, compare candidates, and train local audit models.", "developerName": "AuditResearch", "category": "Productivity", "capabilities": ["Interactive"]}}}
+}

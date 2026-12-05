@@ -1,0 +1,8 @@
+{
+  "mcpServers": {"auditresearch": {
+    "command": "python", "env_vars": ["AUDITRESEARCH_HOME"],
+    "args": ["-X", "utf8", "-B", "${PLUGIN_ROOT}/auditresearch/launch.py"],
+    "cwd": "${PLUGIN_ROOT}",
+    "env": {"PYTHONUTF8":"1"}
+  }}
+}

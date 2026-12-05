@@ -1,0 +1,8 @@
+{
+  "name": "auditresearch",
+  "version": "0.2.3",
+  "description": "Run local content safety reviews and regression experiments.",
+  "author": {"name":"AuditResearch"},
+  "mcpServers": "./.mcp.json",
+  "interface": {"displayName":"AuditResearch","shortDescription":"Local content safety audits","longDescription":"Review text, generate synthetic scenarios, compare candidates, and train local audit models.","developerName":"AuditResearch","category":"Productivity","capabilities":["Interactive"]}
+}
