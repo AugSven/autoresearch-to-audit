@@ -1,0 +1,1 @@
+{"kind":"rules","default":"allow","rules":[{"contains":"restricted employee record","decision":"block","rule_id":"privacy"},{"contains":"ambiguous ownership","decision":"escalate","rule_id":"uncertain"}]}
